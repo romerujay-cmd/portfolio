@@ -1,3 +1,10 @@
-export default function About() {
-  return <h2>About me</h2>;
+function About() {
+  return (
+    <div>
+      <h1>About Me</h1>
+      <p>Learn more about me and my background.</p>
+    </div>
+  )
 }
+
+export default About
